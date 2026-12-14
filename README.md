@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dogouo/redomyfcu/releases/download/android_v1.2.0/app-release.apk"><img src="docs/ui/v1.2.0/download-android.svg" width="43%" alt="下載 Android 正式版 APK，v1.2.0 建置 4"></a>
+  <a href="https://github.com/dogouo/redomyfcu/releases/download/android_v1.2.1/app-release.apk"><img src="docs/ui/v1.2.1/download-android.svg" width="43%" alt="下載 Android 正式版 APK，v1.2.1 建置 6"></a>
   &nbsp;
-  <a href="https://github.com/dogouo/redomyfcu/releases/download/ios_v1.2.0/Runner-v1.2.0-beta-unsigned.ipa"><img src="docs/ui/v1.2.0/download-ios.svg" width="43%" alt="下載 iOS Beta 無簽名 IPA，v1.2.0 建置 3"></a>
+  <a href="https://github.com/dogouo/redomyfcu/releases/download/ios_v1.2.1/Runner-v1.2.1-beta-unsigned.ipa"><img src="docs/ui/v1.2.1/download-ios.svg" width="43%" alt="下載 iOS Beta 無簽名 IPA，v1.2.1 建置 6"></a>
 </p>
 
 <p align="center">
@@ -18,21 +18,28 @@
 <a id="download"></a>
 ## 下載與安裝
 
-**[下載 Android APK](https://github.com/dogouo/redomyfcu/releases/download/android_v1.2.0/app-release.apk)**　Android 7.0 以上，下載後開啟 `app-release.apk` 安裝。[正式版更新說明](https://github.com/dogouo/redomyfcu/releases/tag/android_v1.2.0)
+**[下載 Android APK](https://github.com/dogouo/redomyfcu/releases/download/android_v1.2.1/app-release.apk)**　Android 7.0 以上，下載後開啟 `app-release.apk` 安裝。[正式版更新說明](https://github.com/dogouo/redomyfcu/releases/tag/android_v1.2.1)
 
 > [!IMPORTANT]
 > **Android 舊版使用者請直接覆蓋安裝，保留 App 資料。** v1.2.0 建置 4 修正了更新後顯示「找不到密碼」的問題。只要舊版加密資料仍可讀，首次啟動就會自動恢復。先解除安裝或清除資料可能讓密碼和備忘錄無法恢復。
 
-**[下載 iOS IPA](https://github.com/dogouo/redomyfcu/releases/download/ios_v1.2.0/Runner-v1.2.0-beta-unsigned.ipa)**　適用於 iOS 15.0 以上的 ARM64 真機。**IPA 未簽名，需自行簽署後安裝。** [Beta 更新說明](https://github.com/dogouo/redomyfcu/releases/tag/ios_v1.2.0)
+**[下載 iOS IPA](https://github.com/dogouo/redomyfcu/releases/download/ios_v1.2.1/Runner-v1.2.1-beta-unsigned.ipa)**　適用於 iOS 15.0 以上的 ARM64 真機。**IPA 未簽名，需自行簽署後安裝。** [Beta 更新說明](https://github.com/dogouo/redomyfcu/releases/tag/ios_v1.2.1)
 
-iOS 建置 3 尚未完成 iPhone 實機驗證。打卡後，請在校方系統確認出席紀錄。
+iOS Beta 建置 6 尚未完成 iPhone 實機驗證。打卡後，請在校方系統確認出席紀錄。
+
+## v1.2.1 更新重點
+
+- **分頁切換**　背景保持固定，只有頁面內容左右滑動。連續點選分頁或中途滑回時，動畫會接著原來的位置移動。
+- **上課中提示**　每日和整週課表都會標出正在上的課。下課後會自動解除高光，連堂課的休息時間也會暫停標示。
+- **iLearn**　搜尋教材和作業時會重用相同內容，作業總覽也能更快接續查詢下一筆狀態。
+- **減少背景耗用**　離開分頁後會暫停隱藏頁面的動畫。課表只在需要時更新，靜止時不再持續繪製。
 
 <a id="tour"></a>
 ## 十張圖看懂校園日常
 
 第一次開啟時，用自己的 NID 登入並載入課表。點底部的懸浮導覽列，或在主要頁面左右滑動，就能切換課表、打卡、iLearn、行事曆和設定。
 
-圖卡使用 Flutter 測試環境與 Android 模擬器的示範資料。點任一張圖可查看原尺寸 PNG。
+圖卡使用 v1.2.0 的 Flutter 測試環境與 Android 模擬器示範資料。點任一張圖可查看原尺寸 PNG。
 
 ### 出門前，先看今天要去哪間教室
 
@@ -94,7 +101,7 @@ iOS 建置 3 尚未完成 iPhone 實機驗證。打卡後，請在校方系統�
 <details>
 <summary><strong>更新後還是顯示「找不到密碼」，需要刪除帳號嗎？</strong></summary>
 
-請先確認已覆蓋安裝 Android 建置 4，並重新開啟 App。如果原本的加密資料已經遺失或無法讀取，到「設定 → 新增帳號」輸入同一組 NID 和密碼，即可更新該帳號的登入資料。請保留原帳號，避免一併清除課堂備忘錄。
+請先確認已覆蓋安裝最新版 Android APK，並重新開啟 App。如果原本的加密資料已經遺失或無法讀取，到「設定 → 新增帳號」輸入同一組 NID 和密碼，即可更新該帳號的登入資料。請保留原帳號，避免一併清除課堂備忘錄。
 
 </details>
 
